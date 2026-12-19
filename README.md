@@ -1,7 +1,7 @@
 # ML
 
-The work includes a compilation of code aimed at making a chatbot for process hazard risk assessment. 
-The user is supposed to give a description of the type of feed conditions, explain the process flow to the chatbot - and chatbot is supposed to identify the risks, hazards. 
+The work includes code aimed to study TGA analysis of PVC sample and make an assessment of it's applications in predicting mass loss curves. SVR , KNN and RFR were performed to predict the residual mass as a function of time. 
+Research Paper Link: https://www.sciencedirect.com/science/article/abs/pii/S0960852426006309
 
 Present Aim:
-- Make a .csv file with 4 columns: process_description, feed_type, process_flow, and hazard
+- The dataset.csv file contains the TGA data shared by IIT Madras 
